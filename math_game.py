@@ -41,4 +41,4 @@ while True:
     print(f"Счёт — Ты: {points['player']} | Компьютер: {points['comp']}\n" + "-" * 30)
     print(f"\nИгра окончена! Итоговый счёт — Ты: {points['player']} | Компьютер: {points['comp']}")
 print("Конец")
-print("Конец игры11")
+print("Конец игры")
